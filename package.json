@@ -1,0 +1,22 @@
+{
+  "name": "fx-fundamentals-pro",
+  "version": "1.0.0",
+  "main": "expo/AppEntry.js",
+    "scripts": {
+    "start": "expo start",
+    "eas-build-pre-install": "node make-icons.js",
+    "export-web": "node make-icons.js && expo export -p web && node make-icons.js && node -e \"const fs=require('fs'),f='dist/index.html';let h=fs.readFileSync(f,'utf8');h=h.replace('</head>','<link rel=\\\"manifest\\\" href=\\\"/manifest.json?v=2\\\"><link rel=\\\"icon\\\" type=\\\"image/svg+xml\\\" href=\\\"/fx-logo.svg?v=2\\\"><meta name=\\\"theme-color\\\" content=\\\"#000000\\\"><meta name=\\\"mobile-web-app-capable\\\" content=\\\"yes\\\"><meta name=\\\"apple-mobile-web-app-capable\\\" content=\\\"yes\\\"><meta name=\\\"apple-mobile-web-app-status-bar-style\\\" content=\\\"black-translucent\\\"><style>html,body,#root{background:#000000!important;margin:0;padding:0;}</style></head>');fs.writeFileSync(f,h);\""
+  },
+  
+  "dependencies": {
+    "expo": "~54.0.0",
+    "react": "19.1.0",
+    "react-native": "0.81.4",
+    "react-native-web": "^0.21.0",
+    "react-dom": "19.1.0",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo-notifications": "~0.32.0",
+    "expo-local-authentication": "~17.0.9",
+    "expo-secure-store": "~15.0.8"
+  }
+}

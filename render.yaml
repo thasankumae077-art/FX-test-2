@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: fx-fundamentals-pro
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: https://fxfundamental.online,https://www.fxfundamental.online
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: DESK_PASSWORD
+        sync: false
